@@ -44,7 +44,7 @@ class _RekapScreenState extends State<RekapScreen> {
             mainAxisSize: MainAxisSize.min,
             children: [
               DropdownButtonFormField<String>(
-                value: kode,
+                initialValue: kode,
                 decoration: const InputDecoration(labelText: 'Kode Bukti'),
                 items: const [
                   DropdownMenuItem(value: 'BKM', child: Text('BKM (Kas Masuk)')),
@@ -54,7 +54,7 @@ class _RekapScreenState extends State<RekapScreen> {
                 onChanged: (v) => kode = v ?? 'BKK',
               ),
               DropdownButtonFormField<String>(
-                value: unit,
+                initialValue: unit,
                 decoration: const InputDecoration(labelText: 'Unit'),
                 items: const [
                   DropdownMenuItem(value: 'Pusat', child: Text('Pusat')),
